@@ -48,7 +48,7 @@ export default function Login() {
             WebkitTextFillColor: 'transparent',
             filter: 'drop-shadow(0 0 10px rgba(88, 101, 242, 0.5))'
           }}>
-            Z
+            K
           </span>
         </div>
         <h2 className="brand-text-glow" style={{ margin: 0, paddingBottom: '5px' }}>KYRO</h2>
